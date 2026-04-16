@@ -1,0 +1,138 @@
+/* Feedback List Styles */
+.feedback-list {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.feedback-list h2 {
+  margin: 0 0 16px 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.feedback-count {
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+/* Empty State */
+.empty-state {
+  padding: 40px 24px;
+  text-align: center;
+  background: #f9fafb;
+  border: 2px dashed #e5e7eb;
+  border-radius: 8px;
+}
+
+.empty-state p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+/* Feedback Items Container */
+.feedback-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Individual Feedback Item */
+.feedback-item {
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #f9fafb;
+  transition: all 0.2s;
+}
+
+.feedback-item:hover {
+  border-color: #d1d5db;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Feedback Header (Name + Emoji) */
+.feedback-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.feedback-user {
+  flex: 1;
+}
+
+.user-name {
+  margin: 0 0 4px 0;
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 15px;
+}
+
+.user-email {
+  margin: 0;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.feedback-emoji {
+  font-size: 28px;
+  line-height: 1;
+  padding: 4px 8px;
+  background: white;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+/* Feedback Message */
+.feedback-message {
+  margin: 8px 0;
+  color: #374151;
+  font-size: 14px;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+/* Feedback Timestamp */
+.feedback-time {
+  margin: 0;
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+  .feedback-list {
+    padding: 16px;
+  }
+
+  .feedback-header {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .feedback-emoji {
+    align-self: flex-start;
+  }
+
+  .feedback-item {
+    padding: 12px;
+  }
+
+  .user-name {
+    font-size: 14px;
+  }
+
+  .feedback-message {
+    font-size: 13px;
+  }
+}
